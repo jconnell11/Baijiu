@@ -73,11 +73,13 @@ Now screw the antenna onto its gold connector and bend it 90 degrees vertical. T
 
 ### Calibration
 
-The calibration of the camera is accomplished through a utility that requires you to manually mouse click on certain features in the image. First, calibrate the __arm servos__ as described in the [Setup](assembly.md) section. Then start the program below and follow its instructions.
+First, you need to calibrate the __arm servos__ as described in the [Setup](assembly.md) section. 
 
-    py pc_blulink.py baijiu_cal
+Next, the calibration of the camera is accomplished through a [utility](../project/baijiu_cal) that requires you to manually mouse click on certain features in the image. Start the program below and follow its instructions.
 
-This will automatically rewrite the configuration file with the camera offsets determined.
+    camcal
+
+This automatically rewrites the configuration file with the camera offsets determined (no copying needed).
 
 ---
 
